@@ -1,0 +1,4 @@
+#install on terminal
+pip install streamlit pandas plotly
+#to run
+python -m streamlit run app.py
